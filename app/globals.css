@@ -772,6 +772,23 @@ main {
   margin-top: 44px;
   padding-top: 20px;
   border-top: 1px solid var(--steel);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+.nexus {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  color: var(--mute);
+  text-decoration: none;
+  transition: color 0.25s var(--ease);
+}
+.nexus:hover {
+  color: var(--white);
+  text-decoration: underline;
 }
 @media (max-width: 1120px) {
   .plans {

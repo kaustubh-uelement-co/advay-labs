@@ -30,9 +30,12 @@ export default function Footer() {
           <a href={`${LIVE_SITE}/refund-policy`}>Refunds</a>
         </div>
       </div>
-      <p className="end small">
-        © 2026 Advay Labs. Superconducting quantum hardware from India.
-      </p>
+      <div className="end small">
+        <p>© 2026 Advay Labs. Superconducting quantum hardware from India.</p>
+        <a className="nexus" href="https://uelement.co/nexus/" target="_blank" rel="noopener noreferrer">
+          Built on UElement Nexus
+        </a>
+      </div>
     </footer>
   );
 }
