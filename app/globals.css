@@ -110,12 +110,6 @@ ol {
   padding: 10px 16px;
   z-index: 50;
 }
-.note {
-  background: var(--black);
-  color: var(--mute);
-  font-size: 0.82rem;
-  padding: 7px var(--pad);
-}
 header {
   position: sticky;
   top: 0;

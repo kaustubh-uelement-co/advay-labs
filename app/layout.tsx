@@ -3,7 +3,6 @@ import localFont from "next/font/local";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import MetalGradients from "@/components/MetalGradients";
-import { LIVE_SITE } from "@/lib/site";
 import "./globals.css";
 
 const archivo = localFont({
@@ -14,10 +13,22 @@ const archivo = localFont({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Advay Labs website redesign concept", template: "%s | Advay Labs redesign concept" },
-  description: "Unofficial redesign concept for the Advay Labs website.",
-  // Keep the concept out of search results. Remove this only if Advay Labs adopts the site.
-  robots: { index: false, follow: false },
+  title: { default: "Advay Labs — Superconducting Quantum Hardware", template: "%s | Advay Labs" },
+  description:
+    "Advay Labs is developing SQPU256, a 256-qubit superconducting quantum processor and integrated hardware-software stack in India.",
+  openGraph: {
+    title: "Advay Labs — Superconducting Quantum Hardware",
+    description:
+      "Advay Labs is developing SQPU256, a 256-qubit superconducting quantum processor and integrated hardware-software stack in India.",
+    type: "website",
+    siteName: "Advay Labs",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Advay Labs — Superconducting Quantum Hardware",
+    description:
+      "Advay Labs is developing SQPU256, a 256-qubit superconducting quantum processor and integrated hardware-software stack in India.",
+  },
 };
 export const viewport: Viewport = { themeColor: "#17181a" };
 
@@ -29,9 +40,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#main">
           Skip to content
         </a>
-        <div className="note">
-          Unofficial redesign concept. The live site is <a href={LIVE_SITE}>advaylabs.com</a>.
-        </div>
         <Header />
         <main id="main" tabIndex={-1}>
           {children}

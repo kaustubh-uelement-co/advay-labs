@@ -31,7 +31,7 @@ export default function Footer() {
         </div>
       </div>
       <p className="end small">
-        Unofficial design concept prepared for discussion. Content adapted from advaylabs.com, December 2026.
+        © 2026 Advay Labs. Superconducting quantum hardware from India.
       </p>
     </footer>
   );
