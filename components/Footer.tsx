@@ -32,7 +32,7 @@ export default function Footer() {
       </div>
       <div className="end small">
         <p>© 2026 Advay Labs. Superconducting quantum hardware from India.</p>
-        <a className="nexus" href="https://uelement.co/nexus/" target="_blank" rel="noopener noreferrer">
+        <a className="nexus" href="https://nexus.uelement.co/" target="_blank" rel="noopener noreferrer">
           Built on UElement Nexus
         </a>
       </div>
